@@ -1,0 +1,125 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Power BI Controller</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        font-family: system-ui, "Segoe UI", sans-serif;
+      }
+
+      body {
+        margin: 0;
+        padding: 16px;
+        background: #2d2d2d;
+        color: #f2f2f2;
+        font-size: 13px;
+      }
+
+      label {
+        display: block;
+        margin: 0 0 10px;
+      }
+
+      span {
+        display: block;
+        margin-bottom: 4px;
+        color: #cfcfcf;
+      }
+
+      input,
+      textarea {
+        width: 100%;
+        box-sizing: border-box;
+        border: 1px solid #555;
+        border-radius: 4px;
+        padding: 7px 8px;
+        background: #1f1f1f;
+        color: #fff;
+        font: inherit;
+      }
+
+      textarea {
+        min-height: 96px;
+        resize: vertical;
+      }
+
+      .hint {
+        color: #a9a9a9;
+        line-height: 1.35;
+        margin-top: 4px;
+      }
+    </style>
+  </head>
+  <body>
+    <label data-for="hotkey">
+      <span>SendKeys hotkey</span>
+      <input id="hotkey" name="hotkey" placeholder="^r" />
+      <div class="hint">Beispiele: ^r fuer Ctrl+R, ^s fuer Ctrl+S, {F5} fuer F5.</div>
+    </label>
+
+    <label data-for="windowTitle">
+      <span>Power BI Fenstertitel</span>
+      <input id="windowTitle" name="windowTitle" placeholder="Power BI" />
+    </label>
+
+    <label data-for="pbixPath">
+      <span>PBIX Pfad</span>
+      <input id="pbixPath" name="pbixPath" placeholder="D:\\Reports\\Report.pbix" />
+    </label>
+
+    <label data-for="powerBiPath">
+      <span>Power BI Desktop EXE</span>
+      <input id="powerBiPath" name="powerBiPath" placeholder="C:\\Program Files\\Microsoft Power BI Desktop\\bin\\PBIDesktop.exe" />
+    </label>
+
+    <label data-for="command">
+      <span>PowerShell Befehl</span>
+      <textarea id="command" name="command" placeholder="Start-Process powerbi"></textarea>
+      <div class="hint">Wird lokal mit deinen Benutzerrechten ausgefuehrt.</div>
+    </label>
+
+    <label data-for="projectFolder">
+      <span>Projektordner</span>
+      <input id="projectFolder" name="projectFolder" placeholder="D:\\Reports\\CustomerA" />
+    </label>
+
+    <label data-for="docsUrl">
+      <span>Doku URL</span>
+      <input id="docsUrl" name="docsUrl" placeholder="https://..." />
+    </label>
+
+    <label data-for="extraCommand">
+      <span>Extra PowerShell</span>
+      <textarea id="extraCommand" name="extraCommand" placeholder="Start-Process https://app.powerbi.com"></textarea>
+    </label>
+
+    <label data-for="deliveryFolder">
+      <span>Delivery Ordner</span>
+      <input id="deliveryFolder" name="deliveryFolder" placeholder="D:\\Reports\\Delivery" />
+    </label>
+
+    <label data-for="snippet">
+      <span>DAX Snippet</span>
+      <textarea id="snippet" name="snippet" placeholder="Measure = DIVIDE([Numerator], [Denominator])"></textarea>
+    </label>
+
+    <label data-for="profileConfigPath">
+      <span>Team Config JSON</span>
+      <input id="profileConfigPath" name="profileConfigPath" placeholder="D:\\BI\\streamdeck-team.json" />
+    </label>
+
+    <label data-for="profileName">
+      <span>Profilname</span>
+      <input id="profileName" name="profileName" placeholder="customer-a" />
+    </label>
+
+    <label data-for="commandName">
+      <span>Command Name</span>
+      <input id="commandName" name="commandName" placeholder="publish-draft" />
+    </label>
+
+    <script src="action.js"></script>
+  </body>
+</html>

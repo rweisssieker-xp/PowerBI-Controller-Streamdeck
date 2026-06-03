@@ -1,0 +1,332 @@
+{
+  "$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+  "Actions": [
+    {
+      "UUID": "de.reiner.powerbi-controller.refresh",
+      "Name": "Power BI Refresh",
+      "Icon": "imgs/refresh",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "imgs/refresh",
+          "Title": "Refresh",
+          "TitleAlignment": "bottom",
+          "FontSize": 14
+        }
+      ],
+      "PropertyInspectorPath": "ui/action.html"
+    },
+    {
+      "UUID": "de.reiner.powerbi-controller.save",
+      "Name": "Power BI Save",
+      "Icon": "imgs/save",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "imgs/save",
+          "Title": "Save",
+          "TitleAlignment": "bottom",
+          "FontSize": 14
+        }
+      ],
+      "PropertyInspectorPath": "ui/action.html"
+    },
+    {
+      "UUID": "de.reiner.powerbi-controller.focus",
+      "Name": "Power BI Focus",
+      "Icon": "imgs/focus",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "imgs/focus",
+          "Title": "Focus",
+          "TitleAlignment": "bottom",
+          "FontSize": 14
+        }
+      ],
+      "PropertyInspectorPath": "ui/action.html"
+    },
+    {
+      "UUID": "de.reiner.powerbi-controller.undo",
+      "Name": "Power BI Undo",
+      "Icon": "imgs/undo",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "imgs/undo",
+          "Title": "Undo",
+          "TitleAlignment": "bottom",
+          "FontSize": 14
+        }
+      ],
+      "PropertyInspectorPath": "ui/action.html"
+    },
+    {
+      "UUID": "de.reiner.powerbi-controller.redo",
+      "Name": "Power BI Redo",
+      "Icon": "imgs/redo",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "imgs/redo",
+          "Title": "Redo",
+          "TitleAlignment": "bottom",
+          "FontSize": 14
+        }
+      ],
+      "PropertyInspectorPath": "ui/action.html"
+    },
+    {
+      "UUID": "de.reiner.powerbi-controller.copy",
+      "Name": "Power BI Copy",
+      "Icon": "imgs/copy",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "imgs/copy",
+          "Title": "Copy",
+          "TitleAlignment": "bottom",
+          "FontSize": 14
+        }
+      ],
+      "PropertyInspectorPath": "ui/action.html"
+    },
+    {
+      "UUID": "de.reiner.powerbi-controller.paste",
+      "Name": "Power BI Paste",
+      "Icon": "imgs/paste",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "imgs/paste",
+          "Title": "Paste",
+          "TitleAlignment": "bottom",
+          "FontSize": 14
+        }
+      ],
+      "PropertyInspectorPath": "ui/action.html"
+    },
+    {
+      "UUID": "de.reiner.powerbi-controller.duplicate",
+      "Name": "Duplicate Visual",
+      "Icon": "imgs/duplicate",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "imgs/duplicate",
+          "Title": "Duplicate",
+          "TitleAlignment": "bottom",
+          "FontSize": 12
+        }
+      ],
+      "PropertyInspectorPath": "ui/action.html"
+    },
+    {
+      "UUID": "de.reiner.powerbi-controller.status",
+      "Name": "Power BI Status",
+      "Icon": "imgs/status",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "imgs/status",
+          "Title": "Status",
+          "TitleAlignment": "bottom",
+          "FontSize": 14
+        }
+      ],
+      "PropertyInspectorPath": "ui/action.html"
+    },
+    {
+      "UUID": "de.reiner.powerbi-controller.session",
+      "Name": "Report Session Setup",
+      "Icon": "imgs/session",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "imgs/session",
+          "Title": "Session",
+          "TitleAlignment": "bottom",
+          "FontSize": 12
+        }
+      ],
+      "PropertyInspectorPath": "ui/action.html"
+    },
+    {
+      "UUID": "de.reiner.powerbi-controller.delivery",
+      "Name": "Report Delivery",
+      "Icon": "imgs/delivery",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "imgs/delivery",
+          "Title": "Deliver",
+          "TitleAlignment": "bottom",
+          "FontSize": 12
+        }
+      ],
+      "PropertyInspectorPath": "ui/action.html"
+    },
+    {
+      "UUID": "de.reiner.powerbi-controller.dax-snippet",
+      "Name": "DAX Snippet",
+      "Icon": "imgs/dax",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "imgs/dax",
+          "Title": "DAX",
+          "TitleAlignment": "bottom",
+          "FontSize": 14
+        }
+      ],
+      "PropertyInspectorPath": "ui/action.html"
+    },
+    {
+      "UUID": "de.reiner.powerbi-controller.qa-check",
+      "Name": "Model QA Check",
+      "Icon": "imgs/qa",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "imgs/qa",
+          "Title": "QA",
+          "TitleAlignment": "bottom",
+          "FontSize": 14
+        }
+      ],
+      "PropertyInspectorPath": "ui/action.html"
+    },
+    {
+      "UUID": "de.reiner.powerbi-controller.ritual",
+      "Name": "Guided Refresh Ritual",
+      "Icon": "imgs/ritual",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "imgs/ritual",
+          "Title": "Ritual",
+          "TitleAlignment": "bottom",
+          "FontSize": 12
+        }
+      ],
+      "PropertyInspectorPath": "ui/action.html"
+    },
+    {
+      "UUID": "de.reiner.powerbi-controller.panic-backup",
+      "Name": "Panic Backup",
+      "Icon": "imgs/panic",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "imgs/panic",
+          "Title": "Backup",
+          "TitleAlignment": "bottom",
+          "FontSize": 12
+        }
+      ],
+      "PropertyInspectorPath": "ui/action.html"
+    },
+    {
+      "UUID": "de.reiner.powerbi-controller.team-command",
+      "Name": "Team Profile Command",
+      "Icon": "imgs/team",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "imgs/team",
+          "Title": "Team",
+          "TitleAlignment": "bottom",
+          "FontSize": 14
+        }
+      ],
+      "PropertyInspectorPath": "ui/action.html"
+    },
+    {
+      "UUID": "de.reiner.powerbi-controller.open",
+      "Name": "Open PBIX",
+      "Icon": "imgs/open",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "imgs/open",
+          "Title": "Open",
+          "TitleAlignment": "bottom",
+          "FontSize": 14
+        }
+      ],
+      "PropertyInspectorPath": "ui/action.html"
+    },
+    {
+      "UUID": "de.reiner.powerbi-controller.command",
+      "Name": "PowerShell Command",
+      "Icon": "imgs/command",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "imgs/command",
+          "Title": "PS",
+          "TitleAlignment": "bottom",
+          "FontSize": 14
+        }
+      ],
+      "PropertyInspectorPath": "ui/action.html"
+    }
+  ],
+  "Author": "Reiner",
+  "Category": "Power BI Controller",
+  "CodePath": "bin/plugin.js",
+  "Description": "Controls Power BI Desktop from Stream Deck using configurable Windows hotkeys and PowerShell commands.",
+  "Icon": "imgs/plugin",
+  "Name": "Power BI Controller",
+  "Nodejs": {
+    "Version": "24"
+  },
+  "OS": [
+    {
+      "Platform": "windows",
+      "MinimumVersion": "10"
+    }
+  ],
+  "SDKVersion": 3,
+  "Software": {
+    "MinimumVersion": "7.1"
+  },
+  "UUID": "de.reiner.powerbi-controller",
+  "Version": "0.1.0.0"
+}

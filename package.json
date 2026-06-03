@@ -1,0 +1,36 @@
+{
+  "name": "streamdeck-powerbi-controller",
+  "version": "0.1.0",
+  "description": "Stream Deck controller plugin for Power BI Desktop.",
+  "type": "module",
+  "scripts": {
+    "build": "rollup -c",
+    "generate-icons": "node scripts/generate-icons.mjs",
+    "generate-marketplace-media": "node scripts/generate-marketplace-media.mjs",
+    "watch": "rollup -c -w",
+    "lint": "tsc --noEmit",
+    "validate": "streamdeck validate de.reiner.powerbi-controller.sdPlugin --no-update-check",
+    "install-plugin": "streamdeck link de.reiner.powerbi-controller.sdPlugin",
+    "pack": "streamdeck pack de.reiner.powerbi-controller.sdPlugin --force --no-update-check",
+    "pack:dry-run": "streamdeck pack de.reiner.powerbi-controller.sdPlugin --dry-run --force --no-update-check",
+    "dist": "npm run generate-icons && npm run lint && npm run build && npm run validate && npm run pack"
+  },
+  "dependencies": {
+    "@elgato/streamdeck": "^2.1.0"
+  },
+  "devDependencies": {
+    "@elgato/cli": "^1.7.4",
+    "@rollup/plugin-commonjs": "^28.0.9",
+    "@rollup/plugin-json": "^6.1.0",
+    "@rollup/plugin-node-resolve": "^16.0.3",
+    "@rollup/plugin-typescript": "^12.1.4",
+    "@types/node": "^25.9.1",
+    "rollup": "^4.41.1",
+    "sharp": "^0.34.5",
+    "tslib": "^2.8.1",
+    "typescript": "^5.8.3"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

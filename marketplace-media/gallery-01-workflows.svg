@@ -1,0 +1,88 @@
+
+    <svg xmlns="http://www.w3.org/2000/svg" width="1920" height="960" viewBox="0 0 1920 960">
+      <rect width="1920" height="960" fill="#111827"/>
+      <path d="M0 840C302 720 426 884 702 786c304-108 430-358 748-286 170 38 282 148 470 60v400H0z" fill="#0f766e" opacity=".28"/>
+      <path d="M0 0h1920v960H0z" fill="url(#shade)"/>
+      <defs>
+        <linearGradient id="shade" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#111827"/>
+          <stop offset="1" stop-color="#172554"/>
+        </linearGradient>
+      </defs>
+
+      <text x="138" y="178" font-size="28" font-family="Segoe UI, Arial" fill="#f2c811" font-weight="700">STREAM DECK PLUGIN</text>
+      <text x="138" y="278" font-size="76" font-family="Segoe UI, Arial" fill="#f9fafb" font-weight="800">One-Tap Sessions</text>
+      <text x="142" y="342" font-size="34" font-family="Segoe UI, Arial" fill="#cbd5e1">Open PBIX, project folders and docs together</text>
+      <rect x="142" y="398" width="680" height="72" rx="12" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+      <text x="178" y="445" font-size="25" font-family="Segoe UI, Arial" fill="#f9fafb">Designed for analysts who switch between customer reports all day</text>
+
+      <rect x="184" y="520" width="462" height="250" rx="24" fill="#1f2937" stroke="#334155" stroke-width="3"/>
+              <path d="M236 594h214M236 650h326M236 706h248" stroke="#f9fafb" stroke-width="16" stroke-linecap="round" opacity=".9"/>
+              <path d="M536 594l52 52-52 52" fill="none" stroke="#f2c811" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <rect x="970" y="170" width="648" height="560" rx="28" fill="#0f172a" stroke="#334155" stroke-width="3"/>
+      <text x="1038" y="216" font-size="26" font-family="Segoe UI, Arial" fill="#f9fafb" font-weight="700">Power BI Actions</text>
+      
+          <rect x="1038" y="246" width="104" height="104" rx="14" fill="#1f2937" stroke="#334155" stroke-width="2"/>
+          <rect x="1062" y="266" width="56" height="40" rx="5" fill="#f2c811" opacity="0.95"/>
+          <rect x="1069" y="312" width="42" height="8" rx="4" fill="#f9fafb" opacity="0.95"/>
+          <text x="1090" y="340" font-size="13" font-family="Segoe UI, Arial" text-anchor="middle" fill="#cbd5e1">Refresh</text>
+        
+          <rect x="1170" y="246" width="104" height="104" rx="14" fill="#1f2937" stroke="#334155" stroke-width="2"/>
+          <rect x="1194" y="266" width="56" height="40" rx="5" fill="#f2c811" opacity="0.95"/>
+          <rect x="1201" y="312" width="42" height="8" rx="4" fill="#f9fafb" opacity="0.95"/>
+          <text x="1222" y="340" font-size="13" font-family="Segoe UI, Arial" text-anchor="middle" fill="#cbd5e1">Save</text>
+        
+          <rect x="1302" y="246" width="104" height="104" rx="14" fill="#1f2937" stroke="#334155" stroke-width="2"/>
+          <rect x="1326" y="266" width="56" height="40" rx="5" fill="#f2c811" opacity="0.95"/>
+          <rect x="1333" y="312" width="42" height="8" rx="4" fill="#f9fafb" opacity="0.95"/>
+          <text x="1354" y="340" font-size="13" font-family="Segoe UI, Arial" text-anchor="middle" fill="#cbd5e1">Open</text>
+        
+          <rect x="1434" y="246" width="104" height="104" rx="14" fill="#1f2937" stroke="#334155" stroke-width="2"/>
+          <rect x="1458" y="266" width="56" height="40" rx="5" fill="#f2c811" opacity="0.95"/>
+          <rect x="1465" y="312" width="42" height="8" rx="4" fill="#f9fafb" opacity="0.95"/>
+          <text x="1486" y="340" font-size="13" font-family="Segoe UI, Arial" text-anchor="middle" fill="#cbd5e1">Status</text>
+        
+          <rect x="1038" y="378" width="104" height="104" rx="14" fill="#1f2937" stroke="#334155" stroke-width="2"/>
+          <rect x="1062" y="398" width="56" height="40" rx="5" fill="#f2c811" opacity="0.95"/>
+          <rect x="1069" y="444" width="42" height="8" rx="4" fill="#f9fafb" opacity="0.95"/>
+          <text x="1090" y="472" font-size="13" font-family="Segoe UI, Arial" text-anchor="middle" fill="#cbd5e1">Session</text>
+        
+          <rect x="1170" y="378" width="104" height="104" rx="14" fill="#1f2937" stroke="#334155" stroke-width="2"/>
+          <rect x="1194" y="398" width="56" height="40" rx="5" fill="#f2c811" opacity="0.95"/>
+          <rect x="1201" y="444" width="42" height="8" rx="4" fill="#f9fafb" opacity="0.95"/>
+          <text x="1222" y="472" font-size="13" font-family="Segoe UI, Arial" text-anchor="middle" fill="#cbd5e1">DAX</text>
+        
+          <rect x="1302" y="378" width="104" height="104" rx="14" fill="#1f2937" stroke="#334155" stroke-width="2"/>
+          <rect x="1326" y="398" width="56" height="40" rx="5" fill="#f2c811" opacity="0.95"/>
+          <rect x="1333" y="444" width="42" height="8" rx="4" fill="#f9fafb" opacity="0.95"/>
+          <text x="1354" y="472" font-size="13" font-family="Segoe UI, Arial" text-anchor="middle" fill="#cbd5e1">QA</text>
+        
+          <rect x="1434" y="378" width="104" height="104" rx="14" fill="#1f2937" stroke="#334155" stroke-width="2"/>
+          <rect x="1458" y="398" width="56" height="40" rx="5" fill="#f2c811" opacity="0.95"/>
+          <rect x="1465" y="444" width="42" height="8" rx="4" fill="#f9fafb" opacity="0.95"/>
+          <text x="1486" y="472" font-size="13" font-family="Segoe UI, Arial" text-anchor="middle" fill="#cbd5e1">Deliver</text>
+        
+          <rect x="1038" y="510" width="104" height="104" rx="14" fill="#1f2937" stroke="#334155" stroke-width="2"/>
+          <rect x="1062" y="530" width="56" height="40" rx="5" fill="#f2c811" opacity="0.95"/>
+          <rect x="1069" y="576" width="42" height="8" rx="4" fill="#f9fafb" opacity="0.95"/>
+          <text x="1090" y="604" font-size="13" font-family="Segoe UI, Arial" text-anchor="middle" fill="#cbd5e1">Backup</text>
+        
+          <rect x="1170" y="510" width="104" height="104" rx="14" fill="#1f2937" stroke="#334155" stroke-width="2"/>
+          <rect x="1194" y="530" width="56" height="40" rx="5" fill="#f2c811" opacity="0.95"/>
+          <rect x="1201" y="576" width="42" height="8" rx="4" fill="#f9fafb" opacity="0.95"/>
+          <text x="1222" y="604" font-size="13" font-family="Segoe UI, Arial" text-anchor="middle" fill="#cbd5e1">Team</text>
+        
+          <rect x="1302" y="510" width="104" height="104" rx="14" fill="#1f2937" stroke="#334155" stroke-width="2"/>
+          <rect x="1326" y="530" width="56" height="40" rx="5" fill="#f2c811" opacity="0.95"/>
+          <rect x="1333" y="576" width="42" height="8" rx="4" fill="#f9fafb" opacity="0.95"/>
+          <text x="1354" y="604" font-size="13" font-family="Segoe UI, Arial" text-anchor="middle" fill="#cbd5e1">Ritual</text>
+        
+          <rect x="1434" y="510" width="104" height="104" rx="14" fill="#1f2937" stroke="#334155" stroke-width="2"/>
+          <rect x="1458" y="530" width="56" height="40" rx="5" fill="#f2c811" opacity="0.95"/>
+          <rect x="1465" y="576" width="42" height="8" rx="4" fill="#f9fafb" opacity="0.95"/>
+          <text x="1486" y="604" font-size="13" font-family="Segoe UI, Arial" text-anchor="middle" fill="#cbd5e1">PS</text>
+        
+      <text x="970" y="796" font-size="24" font-family="Segoe UI, Arial" fill="#cbd5e1">Windows focused. Configurable hotkeys and PowerShell automation.</text>
+    </svg>
+  
